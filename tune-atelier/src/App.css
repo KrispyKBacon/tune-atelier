@@ -1,33 +1,104 @@
-
-body{
+/* layout */
+body{ 
   margin: 0px;
 }
 
 #container{
    display: flex; 
    min-height: 100vh;
-   background-color: #bcbcb9;
+   background-color: #7f9db9;
 }
 
 #musicPlayer{
   order: 1;
   padding: 1rem;
-  background-color: #d9d9d5;
-  width: 30%;
+  background-color: #ACB9C8;
+  width: 40%;
 }
 
 main{
   order: 2;
-
-  width: 100%;
+  width: 60%;
 }
-
+  /* navigation */
 nav{
-  padding: 1rem;
-  background-color: #979795;
+  margin-top: 0px;
+  background-color: #576793;
   
 }
 
+nav ul{
+  list-style-type: none;
+  display: flex;
+  margin: 0px;
+  padding: 0px;
+}
+
+nav a{
+  display: block;
+  padding: 0.5rem;
+}
+
+nav a:hover{
+  background-color: #445071;
+}
+
+/* main area */
 #content{
-    padding: 1rem;
+    padding: 1.5rem;
+}
+
+  /* library */
+.library-song{
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 2rem;
+  padding-bottom: 2rem;
+  align-items: flex-start;
+}
+
+.library-song-image{
+  max-width: 200px;
+}
+
+.library-song-info{
+  width: 100%;
+  padding-left: 1rem;
+  padding-right: 1rem;
+
+}
+.albumTitle{
+  text-align: right;
+  margin: 0px;
+  margin-bottom: 20px;
+  font-size: 0.8rem;
+  font-size: clamp(0.8rem, 0.76rem + 0.19999999999999996vw, 1rem);
+  font-weight: 500;
+  padding-right: 0.5rem;
+}
+.album{
+  font-weight:bold;
+}
+.song p{
+  font-size: 0.5rem;
+  font-size: clamp(0.5rem, 0.44rem + 0.30000000000000004vw, 0.8rem);
+  margin: 0px;
+}
+.song{
+  display: flex;
+  align-items: center;
+}
+.songLine{
+  width: 80%;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+hr{
+  border-style:solid;
+  border-width: 1px;
+  border-color: #445071;
+}
+.material-symbols-outlined {
+  color: #445071;
+  padding-left:0.5rem ;
 }
