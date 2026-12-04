@@ -1,14 +1,38 @@
+:root{
+  --bg-color: #7f9db9;
+  --base-variant: #ACB9C8;
+  --accent-one: #576793;
+  --accent-hover: #445071;
+  --text-color: #060c1d;
+}
+
+.red-mode{
+  --bg-color: #48282A;
+  --base-variant: #803C3E;
+  --accent-one: #2B0B0B;
+  --accent-hover: #D44642;
+}
+
+.blue-mode{
+  --bg-color: #7f9db9;
+  --base-variant: #ACB9C8;
+  --accent-one: #576793;
+  --accent-hover: #445071;
+}
+
 /*fonts */
 h1,h2,h3,h4,h5,button,a{
   font-family: "avenir-lt-pro", sans-serif;
   font-weight: 700;
   font-style: normal;
+  color: var(--text-color);
 }
 
 p{
   font-family: "avenir-lt-pro", sans-serif; 
   font-weight: 400;
   font-style: normal;
+  color: var(--text-color);
 }
 
 /* layout */
@@ -19,9 +43,10 @@ body{
 }
 
 #container{
-   display: flex; 
-   min-height: 100vh;
-   background-color: #7f9db9;
+  display: flex; 
+  min-height: 100vh;
+  background-color: #7f9db9;
+  background-color: var(--bg-color) ;
 }
 
 #musicPlayer{
@@ -38,7 +63,7 @@ main{
   /* navigation */
 nav{
   margin-top: 0px;
-  background-color: #576793;
+  background-color: var(--accent-one);
   
 }
 
@@ -56,7 +81,7 @@ nav a{
 }
 
 nav a:hover{
-  background-color: #445071;
+  background-color: var(--accent-hover);
 }
 
 /* main area */
@@ -112,10 +137,10 @@ nav a:hover{
 hr{
   border-style:solid;
   border-width: 1px;
-  border-color: #445071;
+  border-color: var(--accent-hover);
 }
 .material-symbols-outlined {
-  color: #445071;
+  color: var(--accent-hover);
   padding-left:0.5rem ;
 }
 
@@ -124,7 +149,7 @@ hr{
   display: flex;
   justify-content: space-around;
   flex-wrap:wrap;
-  max-height:  90vh;;
+  max-height:  90vh;
   overflow: scroll;
 }
 
@@ -135,5 +160,43 @@ hr{
 .playlistImg{
   max-width: 300px;
   border-radius: 25px;
+}
+
+/* settings page */
+
+#themes{
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+.settingButton{
+  border: none;
+  border-radius: 100px;
+  width:100px;
+  height: 100px;
+  margin: 10px;
+}
+
+#redTheme{
+  background-color: #b13b37;
+}
+#blueTheme{
+  background-color: #324a8c;
+}
+#yellowTheme{
+  background-color: #FFC858;
+}
+#purpleTheme{
+  background-color: #EDA3EB;
+}
+#greenTheme{
+  background-color: #486D4A;
+}
+
+#config{
+  margin-top: 50px;
+  margin-bottom: 50px;
 }
 
