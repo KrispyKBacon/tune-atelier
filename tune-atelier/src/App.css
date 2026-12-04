@@ -178,20 +178,50 @@ hr{
 
 /* playlist page*/
 #playlistArea{
-  display: flex;
-  justify-content: space-around;
-  flex-wrap:wrap;
   max-height:  90vh;
   overflow: scroll;
 }
 
-.playlist{
-  margin: 0.5rem;
+.playlist-song{
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 2rem;
+  padding-bottom: 2rem;
+  align-items: flex-start;
 }
 
-.playlistImg{
-  max-width: 300px;
+.playlist-song-image{
+  max-width: 200px;
   border-radius: 25px;
+}
+
+.playlist-song-info{
+  width: 100%;
+  padding-left: 1rem;
+  padding-right: 1rem;
+
+}
+.playlistTitle{
+  text-align: right;
+  margin: 0px;
+  margin-bottom: 20px;
+  font-size: 0.8rem;
+  font-size: clamp(0.8rem, 0.76rem + 0.19999999999999996vw, 1rem);
+  font-weight: 500;
+  padding-right: 0.5rem;
+}
+
+.song p{
+  font-size: 0.5rem;
+  font-size: clamp(0.5rem, 0.44rem + 0.30000000000000004vw, 0.8rem);
+  margin: 0px;
+}
+
+.playlistArtist{
+  font-weight: 900;
+  font-size: 0.5rem;
+  font-size: clamp(0.5rem, 0.44rem + 0.30000000000000004vw, 0.8rem);
+  
 }
 
 /* settings page */
