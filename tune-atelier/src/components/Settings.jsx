@@ -5,11 +5,14 @@ return (
         <div id="themeArea">
             <h2 className="settingTitles">Change Color Theme</h2>
             <div id="themes">
-                <button id="redTheme" className="settingButton">Red Theme</button>
-                <button id="blueTheme" className="settingButton">Blue Theme</button>
-                <button id="yellowTheme" className="settingButton">Yellow Theme</button>  
-                <button id="purpleTheme" className="settingButton">Purple Theme</button>
-                <button id="greenTheme" className="settingButton">Green Theme</button>    
+                <ThemeOption theme="red"/>
+                <ThemeOption theme="blue"/>
+                <ThemeOption theme="yellow"/>
+                <ThemeOption theme="purple"/>
+                <ThemeOption theme="green"/>
+                <div id="customTheme">
+                    <span class="material-symbols-outlined" id="plus"> add</span>
+                </div>
             </div>
         </div>
         <hr/>            
