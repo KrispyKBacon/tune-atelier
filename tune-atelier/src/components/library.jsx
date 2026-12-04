@@ -2,6 +2,7 @@ function Library(){
 
 return(
     <>
+        <div id="library">
         <div className="library-song">
             <img className="library-song-image" src="https://images.unsplash.com/photo-1609667083964-f3dbecb7e7a5?q=80&w=1760&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" width="100%" height="auto" alt="single cd against a black background"/>
             <div className="library-song-info">
@@ -125,6 +126,7 @@ return(
 
             </div>
         </div>
+    </div>
     </>
 )
 
