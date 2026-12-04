@@ -195,6 +195,27 @@ hr{
   background-color: #486D4A;
 }
 
+#redTheme:hover{
+  background-color: #852e2b;
+  color:whitesmoke;
+}
+#blueTheme:hover{
+  background-color: #27396c;
+  color:whitesmoke;
+}
+#yellowTheme:hover{
+  background-color: #c49a45;
+  color:whitesmoke;
+}
+#purpleTheme:hover{
+  background-color: #c286c0;
+  color:whitesmoke;
+}
+#greenTheme:hover{
+  background-color: #3a583c;
+  color:whitesmoke;
+}
+
 #config{
   margin-top: 50px;
   margin-bottom: 50px;
