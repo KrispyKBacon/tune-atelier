@@ -6,18 +6,45 @@
   --text-color: #060c1d;
 }
 
-.red-mode{
+[data-theme="red"]{
   --bg-color: #48282A;
   --base-variant: #803C3E;
   --accent-one: #2B0B0B;
   --accent-hover: #D44642;
+  --text-color: #ffff;
 }
 
-.blue-mode{
+[data-theme="blue"]{
   --bg-color: #7f9db9;
   --base-variant: #ACB9C8;
   --accent-one: #576793;
   --accent-hover: #445071;
+  --text-color: #060c1d;
+  --alt-text-color: #d7dff6;
+}
+
+[data-theme="yellow"]{
+  --bg-color:#6D5248; 
+  --base-variant: #CFB265;
+  --accent-one: #33251B;
+  --accent-hover: #FFC858;
+  --text-color: #FFFFFF;
+}
+
+[data-theme="purple"]{
+  --bg-color: #62486D;
+  --base-variant: #C8ACC7;
+  --accent-one: #331B2A;
+  --accent-hover: #EDA3EB;
+  --text-color: #ffffff;;
+}
+
+[data-theme="green"]{
+  --bg-color: #486D4A;
+  --base-variant: #cca88d;
+  --accent-one: #331B1B;
+  --accent-hover: #ED9A9B;
+  --text-color: #ffffff;
 }
 
 /*fonts */
@@ -171,49 +198,73 @@ hr{
   margin-top: 50px;
   margin-bottom: 50px;
 }
-.settingButton{
-  border: none;
+
+#theme-red{
+  background-color: #852e2b;
+}
+#theme-red:hover{
+  background-color: #6f2624;
+}
+
+#theme-blue{
+  background-color: #324a8c;
+}
+#theme-blue:hover{
+  background-color: #27396c;
+}
+
+#theme-yellow{
+  background-color: #FFC858;
+}
+#theme-yellow:hover{
+  background-color: #c49a45;
+}
+
+#theme-purple{
+  background-color: #EDA3EB;
+}
+#theme-purple:hover{
+  background-color: #c286c0;
+}
+
+#theme-green{
+  background-color: #28622b;
+}
+#theme-green:hover{
+  background-color: #3a583c;
+}
+
+.theme-option{
+  border: 1px solid;
   border-radius: 100px;
   width:100px;
   height: 100px;
   margin: 10px;
+  cursor: pointer;
 }
 
-#redTheme{
-  background-color: #b13b37;
-}
-#blueTheme{
-  background-color: #324a8c;
-}
-#yellowTheme{
-  background-color: #FFC858;
-}
-#purpleTheme{
-  background-color: #EDA3EB;
-}
-#greenTheme{
-  background-color: #486D4A;
+#customTheme{
+  border: 1px solid;
+  border-radius: 100px;
+  width:100px;
+  height: 100px;
+  margin: 10px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ddd2d2;
 }
 
-#redTheme:hover{
-  background-color: #852e2b;
-  color:whitesmoke;
+#plus{
+  color: #383535;
+  font-size: 3rem;
+  font-size: clamp(3rem, 2.6rem + 2vw, 5rem);
+  padding: 0px;
 }
-#blueTheme:hover{
-  background-color: #27396c;
-  color:whitesmoke;
-}
-#yellowTheme:hover{
-  background-color: #c49a45;
-  color:whitesmoke;
-}
-#purpleTheme:hover{
-  background-color: #c286c0;
-  color:whitesmoke;
-}
-#greenTheme:hover{
-  background-color: #3a583c;
-  color:whitesmoke;
+
+#customTheme:hover{
+    background-color: #bbb4b4;
 }
 
 #config{
