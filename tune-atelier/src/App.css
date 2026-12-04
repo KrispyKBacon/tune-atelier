@@ -117,6 +117,11 @@ nav a:hover{
 }
 
   /* library */
+#library{
+  overflow: scroll;
+  max-height:  90vh;
+}
+
 .library-song{
   display: flex;
   justify-content: space-between;
@@ -190,6 +195,11 @@ hr{
 }
 
 /* settings page */
+
+#settings{
+  overflow: scroll;
+  max-height:  90vh;
+}
 
 #themes{
   display: flex;
