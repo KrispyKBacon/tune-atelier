@@ -52,6 +52,7 @@ nav ul{
 nav a{
   display: block;
   padding: 0.5rem;
+  cursor: pointer;
 }
 
 nav a:hover{
