@@ -11,7 +11,7 @@ return (
                 <ThemeOption theme="purple"/>
                 <ThemeOption theme="green"/>
                 <div id="customTheme">
-                    <span class="material-symbols-outlined" id="plus"> add</span>
+                    <span className="material-symbols-outlined" id="plus"> add</span>
                 </div>
             </div>
         </div>
