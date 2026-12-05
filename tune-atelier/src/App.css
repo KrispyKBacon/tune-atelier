@@ -301,6 +301,16 @@ hr{
   font-weight: 900;
 } 
 
+#addmore{
+  float: right;
+  background-color: var(--accent-one);
+  color: var(--base-variant);
+  border-radius: 5px;
+  font-weight:900;  
+  padding: 1px;
+  margin-top: 10px;
+  cursor: pointer;
+}
 
 /* settings page */
 
