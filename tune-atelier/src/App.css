@@ -91,7 +91,6 @@ main{
 nav{
   margin-top: 0px;
   background-color: var(--accent-one);
-  
 }
 
 nav ul{
@@ -127,11 +126,13 @@ nav a:hover{
   justify-content: space-between;
   padding-bottom: 2rem;
   padding-bottom: 2rem;
-  align-items: flex-start;
+  align-items: center;
 }
 
 .library-song-image{
   max-width: 200px;
+  max-height: 200px;
+  border-radius: 25px;
 }
 
 .library-song-info{
@@ -160,13 +161,19 @@ nav a:hover{
 .song{
   display: flex;
   align-items: center;
+  justify-content: space-between;
+}
+.songTitle{
+  min-width: 100px;
+  margin-right: 10px;
 }
 .songLine{
-  width: 80%;
-  padding-left: 1rem;
+  width: 100%;
   padding-right: 1rem;
 }
 hr{
+  margin-left: auto;
+  margin-right: auto;
   border-style:solid;
   border-width: 1px;
   border-color: var(--accent-hover);
