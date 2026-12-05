@@ -242,16 +242,18 @@ hr{
 
 /* playlist page*/
 #playlistArea{
-  max-height:  90vh;
   overflow: scroll;
+  max-height:  90vh;
 }
 
-.playlist-song{
+.playlist{
   display: flex;
   justify-content: space-between;
   padding-bottom: 2rem;
   padding-bottom: 2rem;
   align-items: flex-start;
+  align-items: center;
+  margin-bottom: 50px;
 }
 
 .playlist-song-image{
@@ -259,34 +261,46 @@ hr{
   border-radius: 25px;
 }
 
-.playlist-song-info{
+.playlist-info{
   width: 100%;
   padding-left: 1rem;
   padding-right: 1rem;
-
+  
 }
 .playlistTitle{
   text-align: right;
-  margin: 0px;
+  margin-top: 0px;
   margin-bottom: 20px;
   font-size: 0.8rem;
   font-size: clamp(0.8rem, 0.76rem + 0.19999999999999996vw, 1rem);
-  font-weight: 500;
+  font-weight: 800;
   padding-right: 0.5rem;
+
 }
 
-.song p{
+.pSongInfo {
+  display: flex;
+  width: 40%;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 25px;
+
+}
+
+.playlistArtist,.playlist-song-title{
   font-size: 0.5rem;
   font-size: clamp(0.5rem, 0.44rem + 0.30000000000000004vw, 0.8rem);
-  margin: 0px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  width: 50%;
 }
 
-.playlistArtist{
+
+.playlist-song-title{
   font-weight: 900;
-  font-size: 0.5rem;
-  font-size: clamp(0.5rem, 0.44rem + 0.30000000000000004vw, 0.8rem);
-  
-}
+} 
+
 
 /* settings page */
 
