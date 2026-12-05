@@ -14,7 +14,7 @@ function MusicPlayer(){
             <div id="mpControls">
                 <span className="material-symbols-outlined">skip_previous</span>
                 <span className="material-symbols-outlined">play_arrow</span>
-                
+                <span className="material-symbols-outlined">skip_next</span>
             </div>
         </div>
 
