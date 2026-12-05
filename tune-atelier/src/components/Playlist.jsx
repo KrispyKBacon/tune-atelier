@@ -8,7 +8,7 @@ function Playlist(){
                     <h3 className="playlistTitle">Playlist Name</h3>
                     <div className="playlistSongs">
                         <div className="song">
-                            <span class="playlist-song-title"> <p>Song Name</p> <p class="playlistArtist"> Artist</p></span>
+                            <span className="playlist-song-title"> <p>Song Name</p> <p class="playlistArtist"> Artist</p></span>
                             <span className="songLine"> <hr/> </span>
                             <p className="songLength"> 00:00</p>
                             <span className="material-symbols-outlined">kid_star</span>
