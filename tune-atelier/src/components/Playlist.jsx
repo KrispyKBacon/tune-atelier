@@ -3,7 +3,7 @@ function Playlist(){
         <>
         <div id="playlistArea">
 
-                <div className="playlist">
+        <div className="playlist">
             <img className="playlist-song-image" src="https://f4.bcbits.com/img/a1671709749_10.jpg" width="100%" height="auto" />
             <div className="playlist-info">
                 <h3 className="playlistTitle">new wave-ish</h3>
@@ -105,7 +105,7 @@ function Playlist(){
                     </div>
 
                 </div>
-
+                <span className="material-symbols-outlined" id="addmore"> add</span>
             </div>
         </div> 
 
@@ -187,7 +187,7 @@ function Playlist(){
                     </div>
 
                 </div>
-
+            <span className="material-symbols-outlined" id="addmore"> add</span>
             </div>
         </div> 
 
@@ -281,7 +281,7 @@ function Playlist(){
                     </div>
 
                 </div>
-
+            <span className="material-symbols-outlined" id="addmore"> add</span>
             </div>
         </div> 
             
