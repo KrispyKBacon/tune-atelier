@@ -110,6 +110,63 @@ nav a:hover{
   background-color: var(--accent-hover);
 }
 
+/* music Player */
+#musicPlayer{
+  order: 1;
+  padding: 3rem;
+  padding-bottom: 1rem;
+  background-color: var(--base-variant);
+  width: 40%;  
+}
+#mpSong{
+  display: block;
+  margin-left: 20%;
+  margin-right: 20%;
+}
+#mpImg{
+  max-width: 500px;
+  border-radius: 50px;  
+}
+#mpSongTitle{
+  margin-top: 20px;
+  margin-bottom: 0px;
+}
+#mpArtist{
+  font-weight: 500;
+  margin: 0px;
+}
+#mpUi{
+  margin: 10px;  
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+#songTracker{
+  background-color: var(--accent-one);
+  display: inline-block;
+  width: 100%;
+  height: 5px;
+  margin: 10px;
+  border-radius: 5px;
+}
+#mpControls{
+  display: flex;
+  justify-content: space-evenly;
+}
+#mpControls span{
+  background-color: var(--bg-color);
+  border-radius: 100px; 
+  padding: 5px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  font-size: clamp(1.5rem, 1.4rem + 0.5vw, 2rem);
+}
+#fx{
+  background-color: var(--accent-one);
+  height: 10rem;
+  width: 100%;
+  border-radius: 25px;
+}
+
 /* main area */
 #content{
     padding: 1.5rem;
