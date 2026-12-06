@@ -11,7 +11,7 @@ const libraryPage = Library;
 const playlistPage = Playlist;
 const settingsPage = Settings;
 
-const [area, areaContent] = useState(libraryPage);
+const [activeTab, setActiveTab] = useState("Library");
 
     return(
         <>
@@ -19,15 +19,17 @@ const [area, areaContent] = useState(libraryPage);
             {/* <Nav/> */}
             <nav>
             <ul>
-                <li onClick={() => areaContent(libraryPage)}><a>Library</a></li>
-                 <li onClick={() => areaContent(playlistPage)}><a>Playlist</a></li>
-                 <li onClick={() => areaContent(settingsPage)}><a>Settings</a></li>
+                <li onClick={() => setActiveTab("Library")}><a>Library</a></li>
+                 <li onClick={() => setActiveTab("Playlist")}><a>Playlist</a></li>
+                 <li onClick={() => setActiveTab("Settings")}><a>Settings</a></li>
              </ul>
             </nav>
 
         
             <div id="content">
-            {area}
+                {activeTab == "Library" && <Library />}
+                {activeTab == "Playlist" && <Playlist />}
+                {activeTab === "Settings" && <Settings />}
             </div>
         </main>
         </>
