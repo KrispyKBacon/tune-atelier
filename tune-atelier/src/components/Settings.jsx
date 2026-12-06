@@ -1,43 +1,42 @@
-import ThemeOption from './ThemeOption.jsx'
-import { useState } from 'react'
+import ThemeOption from './ThemeOption.jsx';
 
-
-function Settings(){
-
-    const [filePath, setFilePath] = useState('');
+function Settings({ onFileSelect, selectedTitle }) {
+    const handleChange = (e) => {
+        const file = e.target.files[0];
+        if (file) {
+            onFileSelect(file);
+        }
+    };
 
     return (
-        <>
         <div id="settings">
             <div id="themeArea">
                 <h2 className="settingTitles">Change Color Theme</h2>
                 <div id="themes">
-                    <ThemeOption theme="red"/>
-                    <ThemeOption theme="blue"/>
-                    <ThemeOption theme="yellow"/>
-                    <ThemeOption theme="purple"/>
-                    <ThemeOption theme="green"/>
+                    <ThemeOption theme="red" />
+                    <ThemeOption theme="blue" />
+                    <ThemeOption theme="yellow" />
+                    <ThemeOption theme="purple" />
+                    <ThemeOption theme="green" />
                     <div id="customTheme">
-                        <span className="material-symbols-outlined" id="plus"> add</span>
+                        <span className="material-symbols-outlined" id="plus">add</span>
                     </div>
                 </div>
             </div>
-            <hr/>            
+            <hr />
 
             <div id="config">
                 <h3>File Path:</h3>
-                <input 
-                id="musicfiles" 
-                type="file"
-                onChange={(e) => setFilePath(e.target.value)}
+                <input
+                    id="musicfiles"
+                    type="file"
+                    accept="audio/*"
+                    onChange={handleChange}
                 />
-
-                <p>Selected: {filePath}</p>
+                <p>Selected: {selectedTitle !== '...' ? selectedTitle : 'None'}</p>
             </div>
         </div>
-        </>
-    )
-
+    );
 }
 
 export default Settings;

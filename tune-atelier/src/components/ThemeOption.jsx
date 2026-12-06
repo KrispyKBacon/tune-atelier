@@ -1,6 +1,5 @@
 import React from "react";
 
-
 const ThemeOption = ({ theme }) => {
     const setTheme = () => {
         document.querySelector("body").setAttribute("data-theme", theme);
@@ -16,4 +15,4 @@ const ThemeOption = ({ theme }) => {
     );
 };
 
-export default ThemeOption
+export default ThemeOption;
